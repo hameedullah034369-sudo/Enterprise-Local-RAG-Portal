@@ -1,0 +1,7 @@
+streamlit
+requests
+pdfplumber
+langchain
+langchain-community
+sentence-transformers
+chromadb
